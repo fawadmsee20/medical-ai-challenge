@@ -1,0 +1,49 @@
+{
+  "model": "blip-base",
+  "samples": [
+    {
+      "index": 55,
+      "true_label": "Normal",
+      "reports": {
+        "binary_guided": {
+          "prompt": "You are a radiologist reviewing a chest X-ray. Please determine: Is this chest X-ray normal, or does it show signs of pneumonia? Provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease.",
+          "report": "you are a radiologist reviewing a chest x - ray. please determine : is this chest x - ray normal, or does it show signs of pneumonia? provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease."
+        }
+      },
+      "image_path": "D:\\Alfaisal\\reports\\figures\\task2\\sample_55_label_normal.png"
+    },
+    {
+      "index": 476,
+      "true_label": "Normal",
+      "reports": {
+        "binary_guided": {
+          "prompt": "You are a radiologist reviewing a chest X-ray. Please determine: Is this chest X-ray normal, or does it show signs of pneumonia? Provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease.",
+          "report": "you are a radiologist reviewing a chest x - ray. please determine : is this chest x - ray normal, or does it show signs of pneumonia? provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease."
+        }
+      },
+      "image_path": "D:\\Alfaisal\\reports\\figures\\task2\\sample_476_label_normal.png"
+    },
+    {
+      "index": 279,
+      "true_label": "Pneumonia",
+      "reports": {
+        "binary_guided": {
+          "prompt": "You are a radiologist reviewing a chest X-ray. Please determine: Is this chest X-ray normal, or does it show signs of pneumonia? Provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease.",
+          "report": "you are a radiologist reviewing a chest x - ray. please determine : is this chest x - ray normal, or does it show signs of pneumonia? provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease."
+        }
+      },
+      "image_path": "D:\\Alfaisal\\reports\\figures\\task2\\sample_279_label_pneumonia.png"
+    },
+    {
+      "index": 276,
+      "true_label": "Pneumonia",
+      "reports": {
+        "binary_guided": {
+          "prompt": "You are a radiologist reviewing a chest X-ray. Please determine: Is this chest X-ray normal, or does it show signs of pneumonia? Provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease.",
+          "report": "you are a radiologist reviewing a chest x - ray. please determine : is this chest x - ray normal, or does it show signs of pneumonia? provide your reasoning based on the visual findings, such as any consolidation, infiltrates, opacity, or air space disease."
+        }
+      },
+      "image_path": "D:\\Alfaisal\\reports\\figures\\task2\\sample_276_label_pneumonia.png"
+    }
+  ]
+}
