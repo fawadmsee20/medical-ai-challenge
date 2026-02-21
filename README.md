@@ -1,6 +1,9 @@
 # Medical AI Challenge
 
-A prototype system integrating CNN classification, VLM report generation, and semantic image retrieval on the PneumoniaMNIST dataset.
+> **GitHub Repository**: [https://github.com/fawadmsee20/medical-ai-challenge](https://github.com/fawadmsee20/medical-ai-challenge)  
+> **Colab Notebook**: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fawadmsee20/medical-ai-challenge/blob/main/notebooks/medical_ai_challenge.ipynb)
+
+A complete prototype system integrating CNN classification, VLM report generation, and semantic image retrieval on the PneumoniaMNIST dataset.
 
 ## Repository Structure
 
