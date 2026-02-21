@@ -1,0 +1,32 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+*.pth
+*.log
+
+# MedMNIST cache
+~/.medmnist/
+
+# Task 3 generated files (large)
+task3_retrieval/embeddings_*.npy
+task3_retrieval/*.index
+
+# Task 2 downloaded model cache
+# (models downloaded via HuggingFace are stored in ~/.cache/huggingface)
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
